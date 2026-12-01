@@ -31,17 +31,11 @@
         text-align: center;
         padding: 40px 0 20px;
       }
-      .title {
-        font-size: clamp(2.5rem, 8vw, 6rem);
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        font-weight: 800;
-        margin: 0;
-      }
-      .subtitle {
-        font-size: 1.1rem;
-        color: var(--muted);
-        margin-top: 16px;
+      .title-art {
+        display: block;
+        width: min(100%, 900px);
+        height: auto;
+        margin: 0 auto;
       }
       .author {
         margin-top: 10px;
@@ -176,8 +170,11 @@
   <body>
     <div class="wrap">
       <header class="hero">
-        <h1 class="title">UNSEEN<br />PATHS</h1>
-        <div class="subtitle">The True Story of Street Life, Drug Addiction and Not Belonging</div>
+        <img
+          class="title-art"
+          src="assets/unseen-paths-title-art.png"
+          alt="UNSEEN PATHS — The True Story of Street Life, Drug Addiction and Not Belonging"
+        />
         <div class="author">Miguel Rodriguez</div>
 
         <div class="cover-showcase">
